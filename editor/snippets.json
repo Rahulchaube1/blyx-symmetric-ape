@@ -1,0 +1,12 @@
+{
+  "symmetric_ape": {
+    "prefix": "symmetric_ape",
+    "body": "symmetric_ape(${1:actual}, ${2:predicted})",
+    "description": "Symmetric Ape \u00b7 Compute mean symmetric absolute percentage error on a 0 to 200 scale with zero contribution when both values are zero."
+  },
+  "Import symmetric_ape": {
+    "prefix": "use_symmetric_ape",
+    "body": "use vendor::symmetric_ape::symmetric_ape;",
+    "description": "Import the installed Symmetric Ape module"
+  }
+}
